@@ -1,6 +1,6 @@
 # UX/UI Quality
 
-[![CI](https://github.com/alexandryasukaitisss-cmd/ux-ui-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/ux-ui-quality/actions/workflows/ci.yml)
+[![CI](https://github.com/aliaksandryasiukatsis/ux-ui-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/aliaksandryasiukatsis/ux-ui-quality/actions/workflows/ci.yml)
 
 [Русский](README.ru.md) · [Skill](skills/ux-ui-quality/SKILL.md) · [License](LICENSE)
 
@@ -15,7 +15,7 @@ A Codex skill for making the right size of UX/UI improvement. Fix a confusing co
 With a Codex CLI that supports plugin marketplaces:
 
 ~~~sh
-codex plugin marketplace add alexandryasukaitisss-cmd/ux-ui-quality
+codex plugin marketplace add aliaksandryasiukatsis/ux-ui-quality
 codex plugin add ux-ui-quality@ux-ui-quality
 codex plugin list --marketplace ux-ui-quality
 ~~~
